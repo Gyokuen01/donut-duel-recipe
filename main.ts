@@ -9,8 +9,8 @@ Glaze: 150g icing sugar, 30ml whole milk, 1 tsp vanilla-bean paste, pinch of sal
 
 1. Whisk flour, yeast, sugar and salt. Add eggs and milk; knead 8 minutes until smooth. Beat in butter a piece at a time; knead 6 minutes more until glossy and stretchy.
 2. Cover and prove 60 minutes at 24\u00b0C until doubled in size.
-3. Roll to 1.5cm thick. Cut 12 rings with an 8cm cutter and a 3cm hole. Rest 30 minutes until puffy.
-4. Fry in neutral oil at 180\u00b0C, 60 seconds per side, until deep golden. Drain 2 minutes on a wire rack.
+3. Roll to 1.5cm thick on a floured surface. Cut 12 rings with an 8cm cutter and a 3cm hole. Rest 30 minutes until puffy.
+4. Fry in sunflower oil at 180\u00b0C, 60 seconds per side, until deep golden; let the oil return to 180\u00b0C between batches. Drain 2 minutes on a wire rack.
 5. Whisk the glaze until smooth. Dip each warm donut once and set 10 minutes until the glaze crackles.
 
 Soft inside, crisp outside; the glaze sets thin and never sticky.`;
